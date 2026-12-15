@@ -1,21 +1,35 @@
-### Hi, I'm Artur 👋
+### Artur Vardikyan — HTML5 Game Engineer
 
-Senior frontend developer working on **WebGL slot games** for the browser and mobile web.
-I build the parts players never notice when they work well: reels that never flicker, assets that load fast
-and fit in GPU memory, and UI that scales from a phone in portrait to a wide desktop screen.
-
-**Stack I use every day:** TypeScript / JavaScript · React 18 · PixiJS (v7 and v8) · `@pixi/react` · GSAP ·
-MobX · Spine 4.1 · KTX2 / Basis Universal textures · Vite · Vitest · Figma-driven responsive layout
+I build browser games with a focus on **game architecture, rendering performance, animation systems and developer
+tooling**. My daily work is WebGL slot games that run on phones and desktops: the engine parts players never notice
+when they work well, like reels that never flicker, assets that load fast and fit in GPU memory, and layouts that
+scale from a phone in portrait to a wide desktop screen.
 
 ### Featured projects
 
 | Project | What it shows |
 |---|---|
-| **[Reel Architecture Playground](https://github.com/ArturVardikyan/New-Reel-Architect)** · [live demo](https://arturvardikyan.github.io/New-Reel-Architect/) | A slot reel engine you can take apart: block strips, a single-tween loop, MobX flag stores and reactions, an unmasked upper layer, small-reel boards. TypeScript strict, PixiJS 8, 112 tests (frame-by-frame headless engine tests + UI tests), CI. |
-| **[KTX2Converter](https://github.com/ArturVardikyan/KTX2Converter)** | A desktop tool that turns PNG art into KTX2 (Basis Universal) textures, with a PixiJS v7 runtime demo and benchmarks of file size and GPU memory against PNG. |
+| **[Reel Architecture Playground](https://github.com/ArturVardikyan/New-Reel-Architect)** · [live demo](https://arturvardikyan.github.io/New-Reel-Architect/) | A slot reel engine you can take apart in the browser: block strips, a single-tween spin loop, MobX flag stores, an unmasked upper layer, stress tests and resource cleanup. TypeScript strict, PixiJS 8, GSAP, React; 112 tests and CI. |
+| **[KTX2 Converter](https://github.com/ArturVardikyan/KTX2Converter)** · [live demo](https://arturvardikyan.github.io/KTX2Converter/) | A Unity desktop tool that converts Spine and TexturePacker atlases from PNG to KTX2 (Basis Universal), plus a custom KTX2 loader for PixiJS v7. Measured on the demo atlases: −75% GPU memory, −32% download size. 59 Unity tests. |
+
+### Commercial experience
+
+- HTML5 slot games in production: shared game core, reels, betting UI, Spine 4.1 animations, responsive layout
+  from Figma designs (anchored containers, scaling and cropping from a 540×960 base).
+- Asset pipeline and loading: KTX2 textures, lazy loading, memory and resource lifetime fixes.
+- Unity / C#: desktop tools and casual games.
+
+### Stack
+
+**Main:** TypeScript, JavaScript, PixiJS 7/8, React, GSAP, MobX, WebGL, Spine<br>
+**Also:** Unity, C#, Vite, Vitest, Figma
 
 ### What I care about
 
-- **Architecture that survives a real project:** clear Store / View / Controller boundaries, every component configurable from data.
-- **Measured, not guessed:** leak checks, frame-by-frame tests, GPU memory numbers before and after.
-- **Engine-level details:** texture lifetimes, `Text` canvas cleanup, single-renderer lifecycle, seamless animation loops.
+- **Architecture that survives a real project:** clear Store / View / Controller boundaries, components configured from data.
+- **Measured, not guessed:** frame-by-frame tests, leak checks, GPU memory numbers before and after.
+- **Engine-level details:** texture lifetimes, `Text` canvas cleanup, renderer lifecycle, seamless animation loops.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/artur-vardikyan-930a2a293)
