@@ -10,7 +10,7 @@ scale from a phone in portrait to a wide desktop screen.
 | Project | What it shows |
 |---|---|
 | **[Reel Architecture Playground](https://github.com/ArturVardikyan/New-Reel-Architect)** · [live demo](https://arturvardikyan.github.io/New-Reel-Architect/) | A slot reel engine you can take apart in the browser: block strips, a single-tween spin loop, MobX flag stores, an unmasked upper layer, stress tests and resource cleanup. TypeScript strict, PixiJS 8, GSAP, React; 112 tests and CI. |
-| **[KTX2 Converter](https://github.com/ArturVardikyan/KTX2Converter)** · [live demo](https://arturvardikyan.github.io/KTX2Converter/) | A Unity desktop tool that converts Spine and TexturePacker atlases from PNG to KTX2 (Basis Universal), plus a custom KTX2 loader for PixiJS v7. Measured on the demo atlases: −75% GPU memory, −32% download size. 59 Unity tests. |
+| **[KTX2 Converter](https://github.com/ArturVardikyan/KTX2Converter)** · [live demo](https://arturvardikyan.github.io/KTX2Converter/) | A Unity desktop tool that converts Spine and TexturePacker atlases from PNG to KTX2 (Basis Universal), plus a custom KTX2 loader for PixiJS v7. On the open demo atlases: −32% download size (measured) and −75% GPU memory (calculated for BC7 / ASTC). 59 Unity tests. |
 
 ### Commercial experience
 
