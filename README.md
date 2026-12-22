@@ -11,6 +11,8 @@ scale from a phone in portrait to a wide desktop screen.
 |---|---|
 | **[Reel Architecture Playground](https://github.com/ArturVardikyan/New-Reel-Architect)** · [live demo](https://arturvardikyan.github.io/New-Reel-Architect/) | A slot reel engine you can take apart in the browser: block strips, a single-tween spin loop, MobX flag stores, an unmasked upper layer, stress tests and resource cleanup. TypeScript strict, PixiJS 8, GSAP, React; 112 tests and CI. |
 | **[KTX2 Converter](https://github.com/ArturVardikyan/KTX2Converter)** · [live demo](https://arturvardikyan.github.io/KTX2Converter/) | A Unity desktop tool that converts Spine and TexturePacker atlases from PNG to KTX2 (Basis Universal), plus a custom KTX2 loader for PixiJS v7. On the open demo atlases: −32% download size (measured) and −75% GPU memory (calculated for BC7 / ASTC). 59 Unity tests. |
+| **[Spine Scene Viewer](https://github.com/ArturVardikyan/spine-scene-viewer)** · [live demo](https://arturvardikyan.github.io/spine-scene-viewer/) | A browser tool for viewing Spine files, building a scene from them by drag and drop, including nested slots, and checking files for mistakes. PixiJS 7, pixi-spine, KTX2, React, MobX; 45 tests and CI. Using it requires a Spine Editor license. |
+| **[Betting Part Components](https://github.com/ArturVardikyan/betting-part-components)** · [live demo](https://arturvardikyan.github.io/betting-part-components/) | A bet validation engine with 12 configurable rules, integer money and autoplay loss limits, plus a React panel. The engine has no dependencies; 102 tests and CI. |
 
 ### Commercial experience
 
